@@ -1,0 +1,7 @@
+SUBMISSION.md
+duel.py
+duel-fallback.py
+duel-log.md
+duel-raw-*.json
+out/
+__pycache__/
