@@ -5,3 +5,6 @@ duel-log.md
 duel-raw-*.json
 out/
 __pycache__/
+prompt-file.md
+transcripts.tar.gz
+muse-usage.jsonl
